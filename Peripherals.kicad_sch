@@ -3231,7 +3231,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0be1f602-d953-4024-bb46-db80f02c9396")
-		(property "Reference" "U201"
+		(property "Reference" "U104"
 			(at 231.14 92.71 0)
 			(effects
 				(font
@@ -3402,7 +3402,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "U201")
+					(reference "U104")
 					(unit 1)
 				)
 			)
@@ -3549,7 +3549,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "227c85f2-45ca-40ad-9672-bdc64e7b2eab")
-		(property "Reference" "C205"
+		(property "Reference" "C130"
 			(at 88.9 119.38 90)
 			(effects
 				(font
@@ -3730,7 +3730,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C205")
+					(reference "C130")
 					(unit 1)
 				)
 			)
@@ -3745,7 +3745,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "23574ddc-f6ec-4209-b656-671a5fa5911e")
-		(property "Reference" "R202"
+		(property "Reference" "R129"
 			(at 208.28 107.95 90)
 			(effects
 				(font
@@ -3952,7 +3952,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "R202")
+					(reference "R129")
 					(unit 1)
 				)
 			)
@@ -3967,7 +3967,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2be55a96-1eb8-4a7a-8e6f-43473c079951")
-		(property "Reference" "R201"
+		(property "Reference" "R128"
 			(at 259.08 102.87 90)
 			(effects
 				(font
@@ -4174,7 +4174,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "R201")
+					(reference "R128")
 					(unit 1)
 				)
 			)
@@ -4321,7 +4321,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "414296f2-3b2a-4d93-b1db-0d1ce2f9e27e")
-		(property "Reference" "C207"
+		(property "Reference" "C132"
 			(at 102.87 125.73 90)
 			(effects
 				(font
@@ -4500,7 +4500,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C207")
+					(reference "C132")
 					(unit 1)
 				)
 			)
@@ -4648,7 +4648,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7d8c4d98-5127-4739-8fae-f103b75ffee2")
-		(property "Reference" "C200"
+		(property "Reference" "C125"
 			(at 85.09 44.45 90)
 			(effects
 				(font
@@ -4829,7 +4829,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C200")
+					(reference "C125")
 					(unit 1)
 				)
 			)
@@ -4845,7 +4845,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7e13f7f8-493c-40f6-9e20-701521991bd3")
-		(property "Reference" "C202"
+		(property "Reference" "C127"
 			(at 99.06 52.07 90)
 			(effects
 				(font
@@ -5026,7 +5026,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C202")
+					(reference "C127")
 					(unit 1)
 				)
 			)
@@ -5042,7 +5042,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "82a831a4-1fb1-4e53-b945-5f96c0d6af26")
-		(property "Reference" "C204"
+		(property "Reference" "C129"
 			(at 250.19 92.71 0)
 			(effects
 				(font
@@ -5223,7 +5223,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C204")
+					(reference "C129")
 					(unit 1)
 				)
 			)
@@ -5304,7 +5304,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9158abd7-6212-4a43-96af-6f10bbbe3afe")
-		(property "Reference" "C206"
+		(property "Reference" "C131"
 			(at 88.9 127 90)
 			(effects
 				(font
@@ -5483,7 +5483,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C206")
+					(reference "C131")
 					(unit 1)
 				)
 			)
@@ -5630,7 +5630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aabfc3f8-fc2e-4fe0-9891-1a71a1c22fc8")
-		(property "Reference" "U202"
+		(property "Reference" "U105"
 			(at 115.062 139.954 0)
 			(effects
 				(font
@@ -5745,7 +5745,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "U202")
+					(reference "U105")
 					(unit 1)
 				)
 			)
@@ -5760,7 +5760,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b388db04-1c22-40b3-b7ac-ebfb7ba70615")
-		(property "Reference" "C203"
+		(property "Reference" "C128"
 			(at 241.3 92.71 0)
 			(effects
 				(font
@@ -5941,7 +5941,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C203")
+					(reference "C128")
 					(unit 1)
 				)
 			)
@@ -5956,7 +5956,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bc6ace7d-6519-4a02-9578-9baa17c03901")
-		(property "Reference" "R203"
+		(property "Reference" "R130"
 			(at 76.2 148.59 90)
 			(effects
 				(font
@@ -6162,7 +6162,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "R203")
+					(reference "R130")
 					(unit 1)
 				)
 			)
@@ -6177,7 +6177,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c2dfcdaa-a158-44c3-858d-c8e34936605f")
-		(property "Reference" "U200"
+		(property "Reference" "U103"
 			(at 104.14 63.5 0)
 			(effects
 				(font
@@ -6282,7 +6282,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "U200")
+					(reference "U103")
 					(unit 1)
 				)
 			)
@@ -6494,7 +6494,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e802d60a-8fdd-49e6-8141-0fcb2ecf759a")
-		(property "Reference" "R200"
+		(property "Reference" "R127"
 			(at 210.82 100.33 90)
 			(effects
 				(font
@@ -6700,7 +6700,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "R200")
+					(reference "R127")
 					(unit 1)
 				)
 			)
@@ -6781,7 +6781,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f8e2e2a8-ddf7-4792-9af6-9d59dd078dbf")
-		(property "Reference" "TP200"
+		(property "Reference" "TP116"
 			(at 76.2 139.7 90)
 			(effects
 				(font
@@ -6830,7 +6830,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "TP200")
+					(reference "TP116")
 					(unit 1)
 				)
 			)
@@ -6846,7 +6846,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fa274c75-db8a-4ae7-aab7-56a1ae0ac5fc")
-		(property "Reference" "C201"
+		(property "Reference" "C126"
 			(at 85.09 52.07 90)
 			(effects
 				(font
@@ -7027,7 +7027,7 @@
 		(instances
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
-					(reference "C201")
+					(reference "C126")
 					(unit 1)
 				)
 			)
