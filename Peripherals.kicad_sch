@@ -11,6 +11,113 @@
 		(company "Oskar Huotari")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "EasyEDA:BMP388"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2436,6 +2543,14 @@
 		(at 109.22 148.59)
 		(uuid "63531aab-877d-4357-b2b1-2fa1ceaf974d")
 	)
+	(no_connect
+		(at 104.14 77.47)
+		(uuid "758eb345-5f6e-4ccc-88c6-e61f6597958b")
+	)
+	(no_connect
+		(at 82.55 147.32)
+		(uuid "bd059bd8-6096-45bb-b011-9267a883dbb0")
+	)
 	(wire
 		(pts
 			(xy 85.09 133.35) (xy 85.09 132.08)
@@ -2515,16 +2630,6 @@
 			(type default)
 		)
 		(uuid "2c840d60-32d8-483c-a331-a8720695f795")
-	)
-	(wire
-		(pts
-			(xy 82.55 143.51) (xy 82.55 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cf2398b-416d-4dec-bfaf-5de18fd11ce1")
 	)
 	(wire
 		(pts
@@ -2735,6 +2840,16 @@
 			(type default)
 		)
 		(uuid "8a21cd18-1bda-40ad-ba4a-3295528afca9")
+	)
+	(wire
+		(pts
+			(xy 81.28 144.78) (xy 82.55 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9effef2e-5def-4b1a-8b2a-ac91ae4aefc9")
 	)
 	(wire
 		(pts
@@ -2958,16 +3073,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 146.05) (xy 82.55 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e517d06b-c414-45db-bfee-1ee81430f8c5")
-	)
-	(wire
-		(pts
 			(xy 252.73 102.87) (xy 252.73 100.33)
 		)
 		(stroke
@@ -3027,28 +3132,6 @@
 			(justify right)
 		)
 		(uuid "0c191257-f8aa-4208-90a8-a4341a51873e")
-	)
-	(hierarchical_label "BARO_INT"
-		(shape input)
-		(at 104.14 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2d462aca-761b-430f-ada7-9004fb865fb4")
-	)
-	(hierarchical_label "IMU_INT1"
-		(shape input)
-		(at 82.55 143.51 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5a1b36fb-60f9-44fe-8835-9e61504637fb")
 	)
 	(hierarchical_label "SPI_SCK"
 		(shape input)
@@ -3115,17 +3198,6 @@
 			(justify right)
 		)
 		(uuid "dbcd6024-92f0-4cc2-8ac3-011b11689789")
-	)
-	(hierarchical_label "IMU_INT2"
-		(shape input)
-		(at 82.55 146.05 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e72045d2-7f32-43b4-bbfb-267da0c807d8")
 	)
 	(hierarchical_label "SPI_MOSI"
 		(shape input)
@@ -6695,6 +6767,70 @@
 			(project "PILS-1"
 				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
 					(reference "#PWR0208")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 81.28 144.78 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f8e2e2a8-ddf7-4792-9af6-9d59dd078dbf")
+		(property "Reference" "TP200"
+			(at 76.2 139.7 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 76.2 142.24 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 81.28 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 81.28 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 81.28 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7581afcc-998f-43a8-9650-40d2aab72c05")
+		)
+		(instances
+			(project "PILS-1"
+				(path "/1323fd73-fefe-4997-85df-34bdb1f9317d/249429dd-1b15-40eb-9ba1-e30d5f77b3a8"
+					(reference "TP200")
 					(unit 1)
 				)
 			)
